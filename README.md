@@ -16,7 +16,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ranazain9)
 [![Portfolio](https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=google-chrome&logoColor=white)](https://ranazain9.github.io/portfolio-/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:r.zain20041@gmail.com)
-[![CGPA](https://img.shields.io/badge/CGPA-3.75%2F4.0-059669?style=for-the-badge&logo=graduation-cap&logoColor=white)](https://superior.edu.pk)
+[![CGPA](https://img.shields.io/badge/CGPA-3.76%2F4.0-059669?style=for-the-badge&logo=graduation-cap&logoColor=white)](https://superior.edu.pk)
 
 </div>
 
@@ -31,8 +31,8 @@ class RanaZainWaseem:
         self.role        = "AI / Machine Learning Engineer"
         self.education   = "BS Computer Science (2023–2027)"
         self.institution = "The Superior University, Lahore"
-        self.cgpa        = 3.75
-        self.status      = "Open to AI/ML Opportunities & Research Collaborations"
+        self.cgpa        = 3.76
+        self.status      = "Final-year CS student open to AI/ML opportunities"
 
     @property
     def core_domains(self):
@@ -100,10 +100,11 @@ class RanaZainWaseem:
 
 | Project | Tech Stack | Highlights | Links |
 |:--------|:-----------|:-----------|:-----:|
-| 🥇 **AI-Powered Knowledge Navigator** | `CrewAI` `GPT-4o` `Streamlit` `RAG` | Multi-agent research engine orchestrating autonomous search across GitHub, Arxiv, Kaggle & StackOverflow in real-time | [Repo](https://github.com/ranazain9) |
-| 🤖 **Anti-Short Video Addiction Assistant** | `Agentic AI` `RL` `NLP` `FastAPI` | LabLab.AI hackathon project — behavioral analysis and empathetic, non-intrusive mental health interventions | [Repo](https://github.com/ranazain9) |
-| 🩸 **Blood Group Detection with YOLOv8** | `YOLOv8` `Deep Learning` `OpenCV` | End-to-end computer vision pipeline for automated microscopic blood smear image classification | [Repo](https://github.com/ranazain9) |
-| 🎬 **YouTube Semantic RAG Intelligence** | `LangChain` `FAISS` `HuggingFace` | Interactive conversational system parsing video transcripts with semantic search and citation-backed Q&A | [Repo](https://github.com/ranazain9) |
+| **Pearls AQI Predictor** | Python, XGBoost, Hopsworks, GitHub Actions | Lahore AQI and PM2.5 forecasts up to 72 hours ahead. Published 24-hour test R²: 0.84. | [Repo](https://github.com/ranazain9/Pearls-AQI-Predictor) |
+| 🥇 **AI-Powered Knowledge Navigator** | `CrewAI` `GPT-4o` `Streamlit` `RAG` | Multi-agent research engine orchestrating autonomous search across GitHub, Arxiv, Kaggle & StackOverflow in real-time | [Repo](https://github.com/ranazain9/AI-Powered-Knowledge-Navigator-for-Hackathons-Research) |
+| 🤖 **Anti-Short Video Addiction Assistant** | `Agentic AI` `RL` `NLP` `FastAPI` | LabLab.AI hackathon project — behavioral analysis and empathetic, non-intrusive mental health interventions | [Repo](https://github.com/ranazain9/AI-Powered-Anti-Short-Video-Addiction-Assistant) |
+| 🩸 **Blood Group Detection with YOLOv8** | `YOLOv8` `Deep Learning` `OpenCV` | End-to-end computer vision pipeline for automated microscopic blood smear image classification | [Repo](https://github.com/ranazain9/Blood-Group-Detection-By-Image-Processing) |
+| 🎬 **YouTube Semantic RAG Intelligence** | `LangChain` `FAISS` `HuggingFace` | Interactive conversational system parsing video transcripts with semantic search and citation-backed Q&A | [Repo](https://github.com/ranazain9/Gen-AI/tree/main/youtube_chatbot) |
 
 </div>
 
